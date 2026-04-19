@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "id": "8a1f85e6-bfc5-4481-96b8-5f8bd824a2a6",
+      "name": "Alex Morgan",
+      "email": "alex.morgan.dev@email.com",
+      "passwordHash": "6be5f31bd4e3a4269165f3ce2949b168052e272aea79803fb190e6fb0967c2548e528187dda804a7a8c8c02e65b94207ea973051c7e6ea0b3bb1414af4cc4bdb",
+      "salt": "a303b6f6eb20c3e0d4895a1c7d869602",
+      "provider": "local",
+      "createdAt": "2026-04-07T14:18:55.753Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "ba7994cc32932d1d5b0f565e56c3f58c818028f94372ff7a08f4e53089097005",
+      "userId": "8a1f85e6-bfc5-4481-96b8-5f8bd824a2a6",
+      "createdAt": "2026-04-11T17:46:51.161Z"
+    }
+  ],
+  "dashboards": [
+    {
+      "id": "cb142110-d478-46bc-9530-2a370553d2bb",
+      "userId": "8a1f85e6-bfc5-4481-96b8-5f8bd824a2a6",
+      "resumeText": "Alex Morgan\nSenior Software Engineer\nalex.morgan.dev@email.com | linkedin.com/in/alexmorgan | github.com/alexmorgan\n\nProfessional Summary\nExperienced software engineer with 7+ years of experience in full-stack development. Built responsive web applications using React and Node.js, led feature delivery across cross-functional teams, and improved performance for large-scale platforms serving 2M+ users.\n\nExperience\n- Built responsive web applications using React and Node.js for enterprise products.\n- Improved page load performance by 38% and reduced API latency by 24%.\n- Mentored 5 engineers and led code reviews for scalable microservice releases.\n\nProjects\n- ResumeIQ: AI-powered resume analyzer built with React, Vite, and rule-based ATS scoring.\n\nSkills\nJavaScript, React, Node.js, Python, SQL, MongoDB, AWS, Docker, Git, CI/CD, Leadership, Mentoring, Code Reviews, Microservices\n\nEducation\nB.Tech in Computer Science",
+      "jobDescriptionInput": "Senior Full Stack Engineer\nWe are looking for a results-driven engineer with strong experience in React, Node.js, TypeScript, RESTful APIs, AWS, Kubernetes, CI/CD, leadership, mentoring, code reviews, scalable systems, Agile/Scrum, GraphQL, and problem-solving.",
+      "jobDescription": "Senior Full Stack Engineer\nWe are looking for a results-driven engineer with strong experience in React, Node.js, TypeScript, RESTful APIs, AWS, Kubernetes, CI/CD, leadership, mentoring, code reviews, scalable systems, Agile/Scrum, GraphQL, and problem-solving.",
+      "uploadMessage": "Loaded sample resume. Upload a .txt or .md file to replace it.",
+      "updatedAt": "2026-04-07T14:18:55.755Z"
+    }
+  ],
+  "resumes": [],
+  "jobDescriptions": [],
+  "analysisReports": []
+}
